@@ -16,7 +16,7 @@ It employs large language model word embeddings as features for predicting neuro
 ---
 
 ## 📚 Reference
-**Rathore et al.** _A large language model for predicting neurotoxic peptides and neurotoxins._ **#Coming Soon#**
+Rathore AS, Jain S, Choudhury S, Raghava GPS. A large language model for predicting neurotoxic peptides and neurotoxins. Protein Sci. 2025 Aug;34(8):e70200. 
 
 ---
 ### 🖼️ NTxPred2 Workflow Representation
